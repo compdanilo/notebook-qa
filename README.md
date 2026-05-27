@@ -1,22 +1,43 @@
 # notebook-qa
 
-Repositório de estudos e práticas em Quality Assurance.
+Repositório em construção para organizar meus estudos e práticas em **Quality Assurance (QA)**.
 
-## Conteúdo
+A ideia deste projeto é reunir materiais, anotações e exercícios relacionados a testes manuais, automação de testes, validação de dados, testes de API e documentação de bugs.
 
-- Casos de teste (manuais e automatizados)
-- Scripts de automação com Selenium WebDriver (Python)
-- Validação de dados com SQL e Postman
-- Modelos de bug report
+## Objetivo
 
-## Como executar os testes automatizados
+Construir um portfólio prático de QA, registrando minha evolução em diferentes áreas da qualidade de software.
 
-```bash
-git clone https://github.com/compdanilo/notebook-qa.git
-cd notebook-qa/automacao
+Este repositório será usado para praticar e documentar conhecimentos como:
 
-python -m venv venv
-source venv/bin/activate
+- Testes manuais
+- Escrita de casos de teste
+- Criação de cenários de teste
+- Bug reports
+- Automação de testes com Selenium WebDriver e Python
+- Execução de testes com Pytest
+- Testes de API com Postman
+- Validação de dados com SQL
+- Organização de evidências de teste
 
-pip install -r requirements.txt
-pytest test_login.py -v
+## Status do projeto
+
+🚧 **Repositório em construção.**
+
+Atualmente, este projeto está em fase inicial. Os conteúdos serão adicionados gradualmente conforme avanço nos estudos e práticas em QA.
+
+## Estrutura planejada
+
+```text
+notebook-qa/
+├── casos-de-teste/
+│   ├── manuais/
+│   └── automatizados/
+├── automacao/
+│   ├── selenium/
+│   └── pytest/
+├── postman/
+├── sql/
+├── bug-reports/
+├── evidencias/
+└── README.md
